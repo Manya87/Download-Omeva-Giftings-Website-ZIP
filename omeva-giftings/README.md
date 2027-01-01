@@ -1,49 +1,52 @@
-# Omeva Giftings | Corporate Gifting Website
+# OMEVA GIFTINGS
 
-A polished React + Vite **front-end demonstration** for corporate gifting enquiries and order tracking.
+Brand and catalogue website with enquiry, client-tracking and vendor-workflow previews.
 
-## Start on Windows (VS Code)
+## Run locally
 
-1. Install Node.js LTS for Windows ARM64 (for Snapdragon X devices).
-2. Extract this ZIP, then open the `omeva-giftings` folder in VS Code.
-3. Open Terminal > New Terminal and run:
+Open the `omeva-giftings` folder in VS Code, then run:
 
 ```powershell
 npm install
 npm run dev
 ```
 
-4. Open the localhost URL shown in the terminal.
-
-## Pages
-- Home: corporate gifting landing page
-- Collections: corporate gifts, onboarding kits, festive hampers, merchandise
-- How it works: enquiry to delivery process
-- Get a quote: local demo enquiry form
-- Client portal: local enquiry tracking
-- Vendor portal: demo production workflow
-- Admin: demo order management
-
-## IMPORTANT: Demo limitations
-
-- Enquiries and statuses are stored **only in the current browser's localStorage**. They do not sync across devices or users.
-- The client/vendor/admin views are **not secured or authenticated**. All demo enquiries can be viewed from the same browser. Do not enter real customer personal information.
-- No actual email, quotation delivery, file upload, payment collection, database, logistics integration, or backend exists.
-- A fictional sample enquiry is included for demonstration.
-- Replace sample content and contact details with verified business details before publishing.
-- Fonts are loaded from Google Fonts when online, with fallback fonts available offline.
-
-## Production roadmap
-
-1. Add a Node.js/Express API and PostgreSQL database.
-2. Add role-based authentication and authorization for clients, vendors and admins.
-3. Store quotations, sample attachments, approvals, invoices and delivery events on the server.
-4. Integrate payment gateway securely using server-side order creation and webhook verification.
-5. Add input validation, rate limiting, audit logs, privacy policy, backups and deployment configuration.
-
-## Build for production preview
+For a production build:
 
 ```powershell
 npm run build
 npm run preview
 ```
+
+## Website sections
+
+- Home: company positioning, catalogue services and brochure highlights
+- Products & services: corporate stationery, customised gifts, awards, institutional supplies, sportswear and event merchandise
+- About: capabilities listed in the supplied brochure
+- Brochure: page previews and a link to the original eight-page 2027 PDF
+- Contact: quotation email addresses printed in the brochure
+- Quote form: local-only sample enquiry with delivery and privacy fields
+- Client portal: demo order progress lookup by reference and work email
+- Vendor portal: demo production stages without client identity, budget or enquiry notes
+- Privacy & confidentiality: explains preview storage and the intended client/vendor separation
+
+The supplied PDF, logo and brochure-page previews are in `public`.
+
+## Privacy and production readiness
+
+This repository is still a front-end demonstration, not a production order-management service.
+Quote data and workflow stages are stored in the browser's `localStorage`; they are not sent to
+OMEVA. The client reference/email lookup is not authentication, and browser storage is not a
+security boundary. Do not enter real customer information.
+
+The portal screens minimize visible data, and the website describes the intended confidentiality
+rules. Enforcing those rules requires a backend with authenticated client/vendor accounts,
+server-side order ownership and vendor assignment checks, protected document access, and audit
+logging. Do not publish the portals as secure until those controls are implemented and reviewed.
+
+The pages use Google Fonts when online; the Privacy page discloses that external request. The
+phone number printed in the brochure appears to be missing a digit, so only the brochure's email
+addresses are published as direct contact links pending confirmation.
+
+Before production, also confirm the brochure's catalogue year, contact details, institutional
+references, privacy notice, data retention rules and deployment configuration.
